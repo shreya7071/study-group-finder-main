@@ -1,0 +1,18 @@
+{
+  "name": "study-group-finder",
+  "version": "1.0.0",
+  "description": "A full-stack study group finder application",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["study", "groups", "education", "collaboration"],
+  "author": "",
+  "license": "MIT"
+}
+
